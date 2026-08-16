@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文章 · 每周一文</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header article-header">
+    <div class="user-chip-wrap" id="user-chip"></div>
+    <a href="index.html" class="back-btn" aria-label="返回日历">‹ 返回日历</a>
+  </header>
+
+  <main class="container article-container">
+    <article class="panel article-panel" id="article-panel"></article>
+
+    <nav class="panel article-nav" id="article-nav" aria-label="上一篇下一篇"></nav>
+
+    <section class="panel archive-panel" aria-label="往期文章">
+      <h2 class="archive-title">往期文章</h2>
+      <ul class="archive-list" id="archive-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>每周一文 · 周末记得来看新文章</p>
+  </footer>
+
+  <script src="data/users.js"></script>
+  <script src="data/articles.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/article.js"></script>
+</body>
+</html>

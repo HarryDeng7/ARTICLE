@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每周一文 · 日历</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="user-chip-wrap" id="user-chip"></div>
+    <h1 class="site-title">每周一文</h1>
+    <p class="site-subtitle">每一周，一篇文章。点击日历上的文章即可阅读。</p>
+  </header>
+
+  <main class="container">
+    <section class="panel billboard" id="billboard" aria-label="最新一期展板"></section>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span class="scroll-hint-text">向下滑动查看日历</span>
+      <span class="scroll-hint-arrow">▼</span>
+    </div>
+
+    <section class="panel calendar-panel" aria-label="文章日历">
+      <div class="cal-toolbar">
+        <button id="prev-month" class="nav-btn" aria-label="上个月">‹</button>
+        <h2 id="cal-title" class="cal-title">2026年8月</h2>
+        <button id="next-month" class="nav-btn" aria-label="下个月">›</button>
+        <button id="today-btn" class="today-btn">今天</button>
+      </div>
+      <div class="cal-weekdays" id="cal-weekdays"></div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </section>
+
+    <section class="panel month-articles" id="month-articles" aria-label="本月文章列表"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>每周一文 · 周末记得来看新文章</p>
+  </footer>
+
+  <script src="data/users.js"></script>
+  <script src="data/articles.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/calendar.js"></script>
+</body>
+</html>
